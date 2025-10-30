@@ -1,0 +1,7 @@
+{
+  "name": "AI-First Accessible LMS Creator Suite",
+  "description": "A suite of AI-powered tools for course creators, enabling content generation, analysis, and interaction using Gemini. Features include image/video generation, AI chat, live conversation, TTS, and more.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
